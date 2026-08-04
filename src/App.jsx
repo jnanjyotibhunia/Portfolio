@@ -1363,7 +1363,7 @@ function Footer({ isMobile, t }) {
       <span>Designed & developed by{" "}
         <a href="https://github.com/jnanjyotibhunia" target="_blank" rel="noreferrer"
           style={{color:t.textMuted,textDecoration:"none",borderBottom:`1px solid ${t.border}`}}>
-          Your Name
+          Jnanjyoti Bhunia 🧑‍💻
         </a>
       </span>
     </div>
